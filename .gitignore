@@ -1,0 +1,71 @@
+### Large Model Files ###
+# PyTorch models
+*.pt
+*.pth
+*.ckpt
+
+# Hugging Face models
+*.safetensors
+*.bin
+
+# TensorFlow models
+*.pb
+*.h5
+*.hdf5
+
+# ONNX models
+*.onnx
+
+# Large data files
+*.pkl
+*.pickle
+*.parquet
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Large archives
+*.zip
+*.tar.gz
+*.rar
+
+### Hugging Face Cache ###
+.hf_cache/
+**/.hf_cache/
+
+### Python ###
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+*.egg
+.venv/
+venv/
+ENV/
+env/
+
+### Node.js ###
+node_modules/
+.next/
+out/
+*.log
+
+### IDE ###
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+### Environment ###
+.env
+.env.local
+.env.*.local
+*.env
+
